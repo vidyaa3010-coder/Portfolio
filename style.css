@@ -1,0 +1,231 @@
+*{
+    background-color: black;
+}
+p{
+    line-height: 1.8;
+}
+
+.about-content { flex: 3; }
+
+.about-photo {
+  flex: 2;
+  text-align: center;
+  margin-top: 70px;
+}
+
+.profile-img {
+  flex:2;
+  width: 100%;
+  max-width: 320px;
+  border-radius: 20px;
+  background: none;
+  margin-left: 15%;
+  margin-bottom: 3%;
+}
+
+.skill-badge {
+  background-color: #800020;
+  color: #fff;
+  font-size: 1.4rem;       
+  font-weight: 500;
+  padding: 1rem 2rem;      
+  min-width: 150px;       
+  border: 1px solid #b3475f;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.skill-badge:hover {
+  background-color: #a0002a;
+  transform: translateY(-3px);
+}
+
+.skills-card{
+    border: none;
+}
+.skills-card .card-header {
+  border: none;
+}
+
+h1{
+    border-bottom: 3px solid #800020;
+}
+
+h2{
+    border-bottom: 3px solid #800020;
+    margin-top: 30px;
+}
+
+.project-card{
+    border: #800020;
+}
+
+.btn.project-btn{
+    background-color: #800020;
+    color: #fff;
+    border: 1px solid #b3475f;
+    border-radius: 50px;
+    padding: 0.5rem 1.8rem;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn.project-btn:hover {
+    background-color: #a0002a;
+    transform: translateY(-3px);
+}
+
+.resume.btn.project-btn{
+    width:max-content;
+    margin-top: 7px;
+    margin-left: 3px;
+}
+
+.contact h2 {
+    margin-bottom: 15px;
+}
+
+.contact a {
+    text-decoration: none;
+    color: #fff;
+    
+}
+
+.cert {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;                
+  margin: 1.5rem 0;
+}
+
+.cert .list-group-item {
+  background-color: #111;
+  color: #fff;
+  border: none;                   
+  border-left: 4px solid #800020; 
+  border-radius: 8px;
+  padding: 1rem 1.3rem;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.cert .list-group-item a {
+  color: #fff;
+  text-decoration: none;
+  display: block;                 
+}
+
+.cert .list-group-item:hover {
+  background-color: #1f0a10;
+  transform: translateX(6px);
+}
+
+.education p {
+  color: #fff;
+  line-height: 1.8;
+}
+
+.navbar {
+  background-color: rgba(10, 10, 10, 0.9) !important;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(128, 0, 32, 0.35);
+  padding: 0.8rem 1.5rem;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+}
+
+.logo-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #800020, #b3475f);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.logo-text {
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.navbar .nav-link:hover {
+  color: #fff;
+  border-bottom-color: #b3475f;
+}
+
+img { max-width: 100%; height: auto; }
+
+.banner img { width: 100%; display: block; }
+
+.project-card { width: 100%; max-width: 20rem; }
+
+@media (max-width: 768px) {
+  #about .d-flex {
+    flex-direction: column;
+    gap: 1.5rem !important;
+  }
+  .about-photo { 
+    margin-top: 0;
+  }
+  .profile-img { 
+    margin-left: 0; 
+    max-width: 240px; 
+  }
+
+  .skill-badge {
+    font-size: 1rem;
+    padding: 0.6rem 1.2rem;
+    min-width: 0;
+  }
+  .skills-card .card-body { 
+    gap: 0.8rem !important;
+   }
+
+
+  .project-card { max-width: 100%; }
+
+  .cert br { display: none; }
+
+  h2 { font-size: 1.6rem; }
+}
+
+.navbar-toggler {
+  border: 1px solid #b3475f;
+  border-radius: 8px;
+  padding: 0.4rem 0.6rem;
+}
+
+.navbar-toggler-icon {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.btn-close {
+  filter: invert(1);
+}
+
+.site-footer {
+  border-top: 2px solid #800020;
+  margin-top: 2rem;
+  padding: 0.8rem 0;
+  text-align: center;
+}
+
+.footer-copy {
+  color: #888;
+  font-size: 0.85rem;
+  margin: 0;
+}
